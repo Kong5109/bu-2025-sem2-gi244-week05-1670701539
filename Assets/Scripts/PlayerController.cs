@@ -19,6 +19,9 @@ public class PlayerController : MonoBehaviour
     {
         moveAction = InputSystem.actions.FindAction("Move");
         shootAction = InputSystem.actions.FindAction("Shoot");
+
+        moveAction.Enable();
+        shootAction.Enable();
     }
 
     // Update is called once per frame
