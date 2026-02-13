@@ -4,10 +4,18 @@ public class WaveController : MonoBehaviour
 {
     public Transform[] spawnPoint;
 
-    public Wave wave;
+    private Wave wave;
     private int spawnEnemies = 0;
     private float nextSpawnTime = 0;
 
+    public void ChangeWave(Wave wave)
+    {
+        this.wave = wave;
+        spawnEnemies = 0;
+        nextSpawnTime = Time.time;
+    }
+    public bool IsComplete() => spawnEnemies >= wave.enemyCount;
+    
     void Update()
     {
         float t = Time.time;
