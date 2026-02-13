@@ -535,6 +535,7 @@ MonoBehaviour:
     enemyCount: 20
     spawnInterval: 0.5
     waveInterval: 10
+  waveController: {fileID: 1888470326}
 --- !u!4 &535644974
 Transform:
   m_ObjectHideFlags: 0
@@ -1050,7 +1051,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 460dd329f7efb13409f28f013ecc8a36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  speed: 10
+  speed: 30
   xRange: 15
   projectilePrefab: {fileID: 1713378943238565647, guid: 86a9ca02af4c0244ba8a704be35c6180, type: 3}
 --- !u!1 &1888470325
@@ -1088,13 +1089,6 @@ MonoBehaviour:
   - {fileID: 1818025099}
   - {fileID: 1052290957}
   - {fileID: 603241113}
-  wave:
-    enemyPrefabs:
-    - {fileID: 7591800460858037780, guid: 26fb4a3794983844781ecb674ca3474a, type: 3}
-    - {fileID: 4856339743466158455, guid: ef7037a830d2bff408a015608b81e6e5, type: 3}
-    enemyCount: 10
-    spawnInterval: 0.5
-    waveInterval: 10
 --- !u!4 &1888470327
 Transform:
   m_ObjectHideFlags: 0
